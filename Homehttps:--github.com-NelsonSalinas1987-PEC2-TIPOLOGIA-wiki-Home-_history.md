@@ -19,7 +19,12 @@
 * Readme : Este archivo contiene todos los apartados y respuestas según las indicaciones para la realización del proyecto.
 
 * Carpeta análisis: Esta repositorio contiene el análisis en R de dos variables extraídas, con el fin de demostrar la utilidad de los datos, para ello se realizo una regresión lineal simple para poder predecir el valor de apertura de un ítem en relación al cierre.
+  * analisis.RMD : Archivo creado con markdown, donde se presentan todo el proceso del análisis.
+  * analisis.pdf : Archivo para su impresión en PDF.
 
+* Carpeta .idea : Esta carpeta contiene varios archivos de configuración que juegan un papel de utilidad con la codificación en Python.
+
+* Carpeta images: Este repositorio mantiene la grafica representativa del proyecto.
 
 
 

@@ -7,4 +7,4 @@
 
 ### Descripción de los ficheros
 
-![Aquí la descripción de la imagen por si no carga](https://raw.githubusercontent.com/NelsonSalinas1987/PEC2-TIPOLOGIA/main/images/scraping-pec.png)
+![Aquí la descripción de la imagen por si no carga](https://raw.githubusercontent.com/NelsonSalinas1987/PEC2-TIPOLOGIA/main/images/estructura.png)

@@ -11,5 +11,5 @@
 
 #### Estructura principal: PEC2-TIPOLOGIA
 * Carpeta bin: Contiene el driver para el uso del navegador de google chrome y la programacion en Python en el archivo yahoo_scraping.py
-* * chromedriver3.0 : Archivo driver de google chrome
-* * yahoo_scraping.py : Archivo en Python de scraping 
+  * chromedriver3.0 : Archivo driver de google chrome
+  * yahoo_scraping.py : Archivo en Python de scraping 
